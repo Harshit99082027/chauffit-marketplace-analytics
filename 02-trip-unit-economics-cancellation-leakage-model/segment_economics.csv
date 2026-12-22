@@ -1,0 +1,6 @@
+segment,bookings,cancel_rate_pct,avg_fare_net_inr,contribution_per_completed_inr,contribution_margin_pct,leakage_per_booking_inr,net_per_booking_inr
+Day hire outstation,1220,11.2,2858.0,674.0,23.6,56.0,543.0
+Night out,2080,18.8,1738.0,257.0,14.8,38.0,171.0
+Airport transfer,2389,8.6,1013.0,132.0,13.1,12.0,109.0
+Errands and family,2923,13.5,1010.0,118.0,11.7,18.0,84.0
+Office commute,3388,12.0,665.0,25.0,3.8,11.0,12.0

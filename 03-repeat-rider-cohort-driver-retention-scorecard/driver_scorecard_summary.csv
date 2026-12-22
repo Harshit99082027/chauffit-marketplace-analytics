@@ -1,0 +1,5 @@
+risk_band,drivers,churn_rate_pct,avg_weekly_trips,avg_rating,driver_share_pct
+Low,167,0.0,16.0,4.71,25.7
+Watch,261,2.7,16.3,4.61,40.2
+High,166,12.7,15.4,4.58,25.5
+Critical,56,14.3,17.3,4.48,8.6
